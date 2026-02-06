@@ -1,0 +1,19 @@
+{
+  "text": "மற்ற படங்களைப் பற்றிய செய்திகள் எதுவும் வெளி வரவில்லை",
+  "language": "ta",
+  "segments": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 4.0,
+      "text": "மற்ற படங்களைப் பற்றிய செய்திகள் எதுவும் வெளி வரவில்லை",
+      "confidence": -0.14064447085062662
+    }
+  ],
+  "metadata": {
+    "audio_file": "sample_audio\\ta\\ta_01.wav",
+    "timestamp": "2026-01-29T23:04:25.991391",
+    "task": "transcribe",
+    "model": "whisper-medium"
+  }
+}

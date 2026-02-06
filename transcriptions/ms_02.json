@@ -1,0 +1,19 @@
+{
+  "text": "Berapakah harga kupon tersebut?",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 3.0,
+      "text": "Berapakah harga kupon tersebut?",
+      "confidence": -0.15641658646719797
+    }
+  ],
+  "metadata": {
+    "audio_file": "sample_audio\\ms\\ms_02.wav",
+    "timestamp": "2026-01-29T23:02:23.612914",
+    "task": "transcribe",
+    "model": "whisper-medium"
+  }
+}

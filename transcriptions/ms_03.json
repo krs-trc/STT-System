@@ -1,0 +1,19 @@
+{
+  "text": "Sama Maluma Account Bank",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 3.0,
+      "text": "Sama Maluma Account Bank",
+      "confidence": -0.4653152889675564
+    }
+  ],
+  "metadata": {
+    "audio_file": "sample_audio\\ms\\ms_03.wav",
+    "timestamp": "2026-01-29T23:03:02.592651",
+    "task": "transcribe",
+    "model": "whisper-medium"
+  }
+}

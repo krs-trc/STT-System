@@ -1,0 +1,19 @@
+{
+  "text": "The weather felt warmer than yesterday and sky was unusually clear.",
+  "language": "en",
+  "segments": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 6.0,
+      "text": "The weather felt warmer than yesterday and sky was unusually clear.",
+      "confidence": -0.2796802520751953
+    }
+  ],
+  "metadata": {
+    "audio_file": "sample_audio\\en\\en_02.m4a",
+    "timestamp": "2026-01-29T22:59:21.155395",
+    "task": "transcribe",
+    "model": "whisper-medium"
+  }
+}

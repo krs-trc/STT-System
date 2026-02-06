@@ -1,0 +1,33 @@
+{
+  "text": "夏天有很多小朋友在沙滩上网耍,校园衣衫黄糊,风景如画,冬天北风呼啸,雪花飞舞。忽然一到闪电,把天空和大地都照亮了。古城门附近是一个休闲丧心的好去处。",
+  "language": "zh",
+  "segments": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 12.6,
+      "text": "夏天有很多小朋友在沙滩上网耍,校园衣衫黄糊,风景如画,冬天北风呼啸,雪花飞舞。",
+      "confidence": -0.1651758016999235
+    },
+    {
+      "id": 1,
+      "start_time": 12.6,
+      "end_time": 17.6,
+      "text": "忽然一到闪电,把天空和大地都照亮了。",
+      "confidence": -0.1651758016999235
+    },
+    {
+      "id": 2,
+      "start_time": 17.6,
+      "end_time": 22.6,
+      "text": "古城门附近是一个休闲丧心的好去处。",
+      "confidence": -0.1651758016999235
+    }
+  ],
+  "metadata": {
+    "audio_file": "sample_audio\\zh\\zh_02.wav",
+    "timestamp": "2026-01-29T23:08:53.618461",
+    "task": "transcribe",
+    "model": "whisper-medium"
+  }
+}

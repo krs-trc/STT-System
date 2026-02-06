@@ -1,0 +1,19 @@
+{
+  "text": "天文望远镜可以用来观察天空,它到过很多地方观光旅游,山间的小道汪洋曲折,春天来了,山上开满了樱花,下雪以后田野里白矮矮的一片。",
+  "language": "zh",
+  "segments": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 19.0,
+      "text": "天文望远镜可以用来观察天空,它到过很多地方观光旅游,山间的小道汪洋曲折,春天来了,山上开满了樱花,下雪以后田野里白矮矮的一片。",
+      "confidence": -0.18427144664607636
+    }
+  ],
+  "metadata": {
+    "audio_file": "sample_audio\\zh\\zh_03.wav",
+    "timestamp": "2026-01-29T23:09:54.702592",
+    "task": "transcribe",
+    "model": "whisper-medium"
+  }
+}

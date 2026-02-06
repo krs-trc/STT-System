@@ -1,0 +1,54 @@
+{
+  "text": "The stale smell of old beer lingers. It takes heat to bring out the odor. A cold dip restores health and zest. A salt pickle tastes fine with ham. Tacos al pastor are my favorite. A zestful food is the hot cross bun.",
+  "language": "en",
+  "segments": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 4.0,
+      "text": "The stale smell of old beer lingers.",
+      "confidence": -0.1289910843123251
+    },
+    {
+      "id": 1,
+      "start_time": 4.0,
+      "end_time": 7.0,
+      "text": "It takes heat to bring out the odor.",
+      "confidence": -0.1289910843123251
+    },
+    {
+      "id": 2,
+      "start_time": 7.0,
+      "end_time": 10.0,
+      "text": "A cold dip restores health and zest.",
+      "confidence": -0.1289910843123251
+    },
+    {
+      "id": 3,
+      "start_time": 10.0,
+      "end_time": 13.0,
+      "text": "A salt pickle tastes fine with ham.",
+      "confidence": -0.1289910843123251
+    },
+    {
+      "id": 4,
+      "start_time": 13.0,
+      "end_time": 15.0,
+      "text": "Tacos al pastor are my favorite.",
+      "confidence": -0.1289910843123251
+    },
+    {
+      "id": 5,
+      "start_time": 15.0,
+      "end_time": 18.0,
+      "text": "A zestful food is the hot cross bun.",
+      "confidence": -0.1289910843123251
+    }
+  ],
+  "metadata": {
+    "audio_file": "sample_audio\\en\\en_03.wav",
+    "timestamp": "2026-01-29T23:00:10.019971",
+    "task": "transcribe",
+    "model": "whisper-medium"
+  }
+}

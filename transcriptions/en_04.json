@@ -1,0 +1,19 @@
+{
+  "text": "I stopped for coffee, checked my phone and thought about what to cook for dinner.",
+  "language": "en",
+  "segments": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 6.0,
+      "text": "I stopped for coffee, checked my phone and thought about what to cook for dinner.",
+      "confidence": -0.2716210126876831
+    }
+  ],
+  "metadata": {
+    "audio_file": "sample_audio\\en\\en_04.m4a",
+    "timestamp": "2026-01-29T23:00:45.841128",
+    "task": "transcribe",
+    "model": "whisper-medium"
+  }
+}

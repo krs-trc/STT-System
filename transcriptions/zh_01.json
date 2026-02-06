@@ -1,0 +1,54 @@
+{
+  "text": "他用画笔为自己画了一幅美丽的人生狼图,一只白鹿站在河畔的潜水里。书社楼旁边的十字路口有一个公共汽车站,夏日的夕阳很美丽,尤其是夏日大平原的夕阳,那个年代已经一去不复返了。",
+  "language": "zh",
+  "segments": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 4.2,
+      "text": "他用画笔为自己画了一幅美丽的人生狼图,",
+      "confidence": -0.20360742766281653
+    },
+    {
+      "id": 1,
+      "start_time": 4.2,
+      "end_time": 7.7,
+      "text": "一只白鹿站在河畔的潜水里。",
+      "confidence": -0.20360742766281653
+    },
+    {
+      "id": 2,
+      "start_time": 7.7,
+      "end_time": 12.200000000000001,
+      "text": "书社楼旁边的十字路口有一个公共汽车站,",
+      "confidence": -0.20360742766281653
+    },
+    {
+      "id": 3,
+      "start_time": 12.200000000000001,
+      "end_time": 15.3,
+      "text": "夏日的夕阳很美丽,",
+      "confidence": -0.20360742766281653
+    },
+    {
+      "id": 4,
+      "start_time": 15.3,
+      "end_time": 18.5,
+      "text": "尤其是夏日大平原的夕阳,",
+      "confidence": -0.20360742766281653
+    },
+    {
+      "id": 5,
+      "start_time": 18.5,
+      "end_time": 22.0,
+      "text": "那个年代已经一去不复返了。",
+      "confidence": -0.20360742766281653
+    }
+  ],
+  "metadata": {
+    "audio_file": "sample_audio\\zh\\zh_01.wav",
+    "timestamp": "2026-01-29T23:08:03.190090",
+    "task": "transcribe",
+    "model": "whisper-medium"
+  }
+}

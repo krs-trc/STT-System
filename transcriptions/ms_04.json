@@ -1,0 +1,19 @@
+{
+  "text": "Mesaj kepada tutor bahawa saya tidak akan hadir ke kelas ESO.",
+  "language": "ms",
+  "segments": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 6.0,
+      "text": "Mesaj kepada tutor bahawa saya tidak akan hadir ke kelas ESO.",
+      "confidence": -0.3345860481262207
+    }
+  ],
+  "metadata": {
+    "audio_file": "sample_audio\\ms\\ms_04.wav",
+    "timestamp": "2026-01-29T23:03:43.126738",
+    "task": "transcribe",
+    "model": "whisper-medium"
+  }
+}

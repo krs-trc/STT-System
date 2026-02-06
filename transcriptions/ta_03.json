@@ -1,0 +1,19 @@
+{
+  "text": "விமான சேவையை பயன்படுத்து ஓரின் என்கை கூடும்",
+  "language": "ta",
+  "segments": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 4.0,
+      "text": "விமான சேவையை பயன்படுத்து ஓரின் என்கை கூடும்",
+      "confidence": -0.25241756439208984
+    }
+  ],
+  "metadata": {
+    "audio_file": "sample_audio\\ta\\ta_03.wav",
+    "timestamp": "2026-01-29T23:06:01.978943",
+    "task": "transcribe",
+    "model": "whisper-medium"
+  }
+}

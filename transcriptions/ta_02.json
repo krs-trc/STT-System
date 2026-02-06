@@ -1,0 +1,19 @@
+{
+  "text": "ரசிகர்கள் இதில் யாரை விரும்பிக்குறார்கள்?",
+  "language": "ta",
+  "segments": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 3.0,
+      "text": "ரசிகர்கள் இதில் யாரை விரும்பிக்குறார்கள்?",
+      "confidence": -0.1715315341949463
+    }
+  ],
+  "metadata": {
+    "audio_file": "sample_audio\\ta\\ta_02.wav",
+    "timestamp": "2026-01-29T23:05:18.805919",
+    "task": "transcribe",
+    "model": "whisper-medium"
+  }
+}

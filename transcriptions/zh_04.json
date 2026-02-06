@@ -1,0 +1,33 @@
+{
+  "text": "院子门口不远处就是一个地铁站,这是一个美丽而神奇的景象。树上长满了又大又甜的桃子,海豚和鲸鱼的表演是很好看的节目。游举门前的人形道上有一个蓝色的油香。",
+  "language": "zh",
+  "segments": [
+    {
+      "id": 0,
+      "start_time": 0.0,
+      "end_time": 7.0,
+      "text": "院子门口不远处就是一个地铁站,这是一个美丽而神奇的景象。",
+      "confidence": -0.14232888120286008
+    },
+    {
+      "id": 1,
+      "start_time": 7.0,
+      "end_time": 15.0,
+      "text": "树上长满了又大又甜的桃子,海豚和鲸鱼的表演是很好看的节目。",
+      "confidence": -0.14232888120286008
+    },
+    {
+      "id": 2,
+      "start_time": 15.0,
+      "end_time": 20.0,
+      "text": "游举门前的人形道上有一个蓝色的油香。",
+      "confidence": -0.14232888120286008
+    }
+  ],
+  "metadata": {
+    "audio_file": "sample_audio\\zh\\zh_04.wav",
+    "timestamp": "2026-01-29T23:11:10.077278",
+    "task": "transcribe",
+    "model": "whisper-medium"
+  }
+}
